@@ -25,4 +25,4 @@ jobs:
         run: echo " verifying that CI passed..."
 
       - name: Mock SSH Connection
-         run: echo "Connecting to production server at 192.168.1.1..." 
+        run: echo "Connecting to production server at 192.168.1.1..." 
